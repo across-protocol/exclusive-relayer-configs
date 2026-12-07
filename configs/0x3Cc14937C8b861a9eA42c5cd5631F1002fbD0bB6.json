@@ -1,7 +1,7 @@
 {
-  "minExclusivityPeriod": 6,
-  "minProfitThreshold": 0.00065,
-  "balanceMultiplier": 0.85,
-  "maxFillSize": 300,
-  "originChainIds": [8453,42161]
+  "minExclusivityPeriod": 2,
+  "minProfitThreshold": 0.00005,
+  "balanceMultiplier": 0.95,
+  "maxFillSize": 10000,
+  "originChainIds": [1, 10, 56, 137, 8453, 42161, 59144]
 }
