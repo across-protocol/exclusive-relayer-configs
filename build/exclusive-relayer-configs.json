@@ -479,8 +479,8 @@
     "balanceMultiplier": 0.9,
     "maxFillSize": 400,
     "originChainIds": [
-      4663,
-      8453
+      1,
+      56
     ]
   },
   "0xE770516627543fAc25760be0b73D2B51CeFc901b": {
@@ -649,10 +649,10 @@
     ]
   },
   "0xe58DC537F30B3Abff1803b414c181AA4Fa5Edc41": {
-    "minExclusivityPeriod": 5,
-    "minProfitThreshold": 0.001,
+    "minExclusivityPeriod": 3,
+    "minProfitThreshold": 0.0001,
     "balanceMultiplier": 0.9,
-    "maxFillSize": 500,
+    "maxFillSize": 1000,
     "originChainIds": [
       1,
       10,
