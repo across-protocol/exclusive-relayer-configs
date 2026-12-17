@@ -159,13 +159,18 @@
     ]
   },
   "0x3Cc14937C8b861a9eA42c5cd5631F1002fbD0bB6": {
-    "minExclusivityPeriod": 6,
-    "minProfitThreshold": 0.00065,
-    "balanceMultiplier": 0.85,
-    "maxFillSize": 300,
+    "minExclusivityPeriod": 2,
+    "minProfitThreshold": 0.00005,
+    "balanceMultiplier": 0.95,
+    "maxFillSize": 10000,
     "originChainIds": [
+      1,
+      10,
+      56,
+      137,
       8453,
-      42161
+      42161,
+      59144
     ]
   },
   "0x41ee28EE05341E7fdDdc8d433BA66054Cd302cA1": {
@@ -479,8 +484,8 @@
     "balanceMultiplier": 0.9,
     "maxFillSize": 400,
     "originChainIds": [
-      4663,
-      8453
+      1,
+      56
     ]
   },
   "0xE770516627543fAc25760be0b73D2B51CeFc901b": {
@@ -649,10 +654,10 @@
     ]
   },
   "0xe58DC537F30B3Abff1803b414c181AA4Fa5Edc41": {
-    "minExclusivityPeriod": 5,
-    "minProfitThreshold": 0.001,
+    "minExclusivityPeriod": 3,
+    "minProfitThreshold": 0.0001,
     "balanceMultiplier": 0.9,
-    "maxFillSize": 500,
+    "maxFillSize": 1000,
     "originChainIds": [
       1,
       10,
