@@ -3,7 +3,7 @@
 This PR updates an existing configuration file inside the `/configs` directory for the relayer.
 
 > [!IMPORTANT]
-> New relayer addresses are no longer accepted. Relayers are encouraged to migrate to Across V5 instead: see the [Across V5 Auction API docs](https://auction.api.across.to/docs).
+> New relayer addresses are no longer accepted. Relayers are encouraged to migrate to Across V5 instead: register at the [Across Relayer Portal](https://relayer.portal.across.to) and see the [Across V5 Auction API docs](https://auction.api.across.to/docs).
 
 ## 👤 Operator Information
 
